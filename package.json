@@ -22,10 +22,10 @@
     "browser-sync": "^3.0.0",
     "eslint": "^10.15.0",
     "htmlhint": "^1.1.0",
-    "markdownlint-cli2": "^0.24.1",
+    "markdownlint-cli2": "^0.24.2",
     "sharp": "^0.35.5",
-    "stylelint": "^18.0.0",
-    "stylelint-config-standard": "^41.0.0"
+    "stylelint": "^18.1.0",
+    "stylelint-config-standard": "^41.1.0"
   },
   "overrides": {
     "browser-sync": {
